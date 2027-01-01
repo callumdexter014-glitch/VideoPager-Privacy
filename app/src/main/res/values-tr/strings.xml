@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">VIDEO PAGER PRIVACY</string>
+    <string name="brand">VIDEO PAGER</string>
+    <string name="brand_suffix">PRIVACY</string>
+    <string name="settings">Ayarlar</string>
+    <string name="back">Geri</string>
+    <string name="eyebrow">GİZLİLİĞİNİZ, TERCİHİNİZ</string>
+    <string name="home_title">Görüntülü arama durumu</string>
+    <string name="off_title">Görüntülü aramalar kullanılamaz</string>
+    <string name="on_title">Görüntülü aramalara izin veriliyor</string>
+    <string name="off_description">Tercihiniz kullanılamaz olarak ayarlandı.</string>
+    <string name="on_description">Tercihiniz izin veriliyor olarak ayarlandı.</string>
+    <string name="switch_label">Görüntülü aramalara izin ver</string>
+    <string name="state_off">KAPALI</string>
+    <string name="state_on">AÇIK</string>
+    <string name="whatsapp_notice_title">WhatsApp hakkında</string>
+    <string name="whatsapp_notice">Bu düğme tercihinizi bu cihaza kaydeder. WhatsApp aramalarını değiştirmez, engellemez veya müdahale etmez.</string>
+    <string name="settings_title">Ayarlar</string>
+    <string name="language_title">Uygulama dili</string>
+    <string name="language_auto">Otomatik (cihaz dili)</string>
+    <string name="language_picker_title">Dil seçin</string>
+    <string name="privacy_title">Gizlilik bilgileri</string>
+    <string name="privacy_button">Gizlilik bilgilerini oku</string>
+    <string name="privacy_dialog">Aranabilirlik tercihiniz ve dil seçiminiz yalnızca bu cihaza kaydedilir. Bu uygulama WhatsApp hesabınıza, kişilerinize veya aramalarınıza erişmez ve özel izin istemez.\n\nAranabilirlik düğmesi yalnızca kişisel bir hatırlatıcıdır. WhatsApp aramalarını kullanılamaz veya izinli hâle getiremez. WhatsApp arama ayarlarını WhatsApp uygulamasından yönetin.</string>
+    <string name="language_saved">Dil tercihi kaydedildi</string>
+    <string name="auto_language_name">Otomatik (cihaz dili)</string>
+    <string name="language_english">English</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_french">Français</string>
+    <string name="language_portuguese">Português</string>
+    <string name="available_setting">Aranabilirlik tercihi</string>
+    <string name="preference_saved">Bu cihaza kaydedildi</string>
+</resources>

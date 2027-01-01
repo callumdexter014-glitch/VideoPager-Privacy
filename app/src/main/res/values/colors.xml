@@ -1,0 +1,10 @@
+<resources>
+    <color name="background">#0B100E</color>
+    <color name="surface">#131A17</color>
+    <color name="surface_elevated">#19221E</color>
+    <color name="green">#57E389</color>
+    <color name="green_dark">#153A27</color>
+    <color name="text_primary">#F2F7F3</color>
+    <color name="text_secondary">#A3B2A8</color>
+    <color name="outline">#29362F</color>
+</resources>

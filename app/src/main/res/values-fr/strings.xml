@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">VIDEO PAGER PRIVACY</string>
+    <string name="brand">VIDEO PAGER</string>
+    <string name="brand_suffix">PRIVACY</string>
+    <string name="settings">Paramètres</string>
+    <string name="back">Retour</string>
+    <string name="eyebrow">VOTRE VIE PRIVÉE, VOTRE CHOIX</string>
+    <string name="home_title">Disponibilité des appels vidéo</string>
+    <string name="off_title">Les appels vidéo sont indisponibles</string>
+    <string name="on_title">Les appels vidéo sont autorisés</string>
+    <string name="off_description">Votre préférence est réglée sur indisponible.</string>
+    <string name="on_description">Votre préférence est réglée sur autorisé.</string>
+    <string name="switch_label">Autoriser les appels vidéo</string>
+    <string name="state_off">DÉSACTIVÉ</string>
+    <string name="state_on">ACTIVÉ</string>
+    <string name="whatsapp_notice_title">À propos de WhatsApp</string>
+    <string name="whatsapp_notice">Ce bouton enregistre votre préférence sur cet appareil. Il ne modifie, ne bloque et n'intercepte pas les appels WhatsApp.</string>
+    <string name="settings_title">Paramètres</string>
+    <string name="language_title">Langue de l'application</string>
+    <string name="language_auto">Automatique (langue de l'appareil)</string>
+    <string name="language_picker_title">Choisir la langue</string>
+    <string name="privacy_title">Informations sur la confidentialité</string>
+    <string name="privacy_button">Lire les informations de confidentialité</string>
+    <string name="privacy_dialog">Votre préférence de disponibilité et votre choix de langue sont enregistrés uniquement sur cet appareil. Cette application n'accède pas à votre compte WhatsApp, à vos contacts ou à vos appels et ne demande aucune autorisation spéciale.\n\nLe bouton de disponibilité est un simple rappel personnel. Il ne peut pas rendre les appels WhatsApp indisponibles ou autorisés. Gérez les paramètres d'appel dans WhatsApp.</string>
+    <string name="language_saved">Préférence de langue enregistrée</string>
+    <string name="auto_language_name">Automatique (langue de l'appareil)</string>
+    <string name="language_english">English</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_french">Français</string>
+    <string name="language_portuguese">Português</string>
+    <string name="available_setting">Préférence de disponibilité</string>
+    <string name="preference_saved">Enregistré sur cet appareil</string>
+</resources>

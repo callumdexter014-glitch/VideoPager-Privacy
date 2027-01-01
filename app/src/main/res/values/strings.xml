@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">VIDEO PAGER PRIVACY</string>
+    <string name="brand">VIDEO PAGER</string>
+    <string name="brand_suffix">PRIVACY</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="eyebrow">YOUR PRIVACY, YOUR CHOICE</string>
+    <string name="home_title">Video call availability</string>
+    <string name="off_title">Video calls are unavailable</string>
+    <string name="on_title">Video calls are permitted</string>
+    <string name="off_description">Your preference is set to unavailable.</string>
+    <string name="on_description">Your preference is set to permitted.</string>
+    <string name="switch_label">Allow video calls</string>
+    <string name="state_off">OFF</string>
+    <string name="state_on">ON</string>
+    <string name="whatsapp_notice_title">A note about WhatsApp</string>
+    <string name="whatsapp_notice">This switch saves your preference on this device. It does not change, block, or intercept WhatsApp calls.</string>
+    <string name="settings_title">Settings</string>
+    <string name="language_title">App language</string>
+    <string name="language_auto">Automatic (device language)</string>
+    <string name="language_picker_title">Choose language</string>
+    <string name="privacy_title">Privacy information</string>
+    <string name="privacy_button">Read privacy information</string>
+    <string name="privacy_dialog">Your availability preference and language choice are saved only on this device. This app does not access your WhatsApp account, contacts, or calls, and it requests no special permissions.\n\nThe availability switch is a personal reminder only. It cannot make WhatsApp calls unavailable or permitted. Manage WhatsApp call settings in WhatsApp itself.</string>
+    <string name="language_saved">Language preference saved</string>
+    <string name="auto_language_name">Automatic (device language)</string>
+    <string name="language_english">English</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_french">Français</string>
+    <string name="language_portuguese">Português</string>
+    <string name="available_setting">Availability preference</string>
+    <string name="preference_saved">Saved on this device</string>
+</resources>

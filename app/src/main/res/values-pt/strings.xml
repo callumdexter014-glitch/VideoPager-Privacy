@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">VIDEO PAGER PRIVACY</string>
+    <string name="brand">VIDEO PAGER</string>
+    <string name="brand_suffix">PRIVACY</string>
+    <string name="settings">Definições</string>
+    <string name="back">Voltar</string>
+    <string name="eyebrow">A SUA PRIVACIDADE, A SUA ESCOLHA</string>
+    <string name="home_title">Disponibilidade de videochamadas</string>
+    <string name="off_title">Videochamadas indisponíveis</string>
+    <string name="on_title">Videochamadas permitidas</string>
+    <string name="off_description">A sua preferência está definida como indisponível.</string>
+    <string name="on_description">A sua preferência está definida como permitida.</string>
+    <string name="switch_label">Permitir videochamadas</string>
+    <string name="state_off">DESLIGADO</string>
+    <string name="state_on">LIGADO</string>
+    <string name="whatsapp_notice_title">Nota sobre o WhatsApp</string>
+    <string name="whatsapp_notice">Este botão guarda a sua preferência neste dispositivo. Não altera, bloqueia nem interceta chamadas do WhatsApp.</string>
+    <string name="settings_title">Definições</string>
+    <string name="language_title">Idioma da aplicação</string>
+    <string name="language_auto">Automático (idioma do dispositivo)</string>
+    <string name="language_picker_title">Escolher idioma</string>
+    <string name="privacy_title">Informações de privacidade</string>
+    <string name="privacy_button">Ler informações de privacidade</string>
+    <string name="privacy_dialog">A sua preferência de disponibilidade e o idioma escolhido são guardados apenas neste dispositivo. Esta aplicação não acede à sua conta do WhatsApp, aos seus contactos ou chamadas, e não pede permissões especiais.\n\nO botão de disponibilidade é apenas um lembrete pessoal. Não pode tornar as chamadas do WhatsApp indisponíveis ou permitidas. Faça a gestão das definições de chamadas na própria aplicação WhatsApp.</string>
+    <string name="language_saved">Preferência de idioma guardada</string>
+    <string name="auto_language_name">Automático (idioma do dispositivo)</string>
+    <string name="language_english">English</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_french">Français</string>
+    <string name="language_portuguese">Português</string>
+    <string name="available_setting">Preferência de disponibilidade</string>
+    <string name="preference_saved">Guardado neste dispositivo</string>
+</resources>
